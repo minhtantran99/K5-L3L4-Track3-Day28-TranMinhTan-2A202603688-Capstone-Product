@@ -1,6 +1,6 @@
 # Báo cáo nhóm · Day 28 Track 3 · C-M3
 
-- **Tên nhóm / mã nhóm:** Cá nhân · Trần Minh Tân / `TMT202603688`
+- **Tên nhóm / mã nhóm:** Cá nhân · Trần Minh Tân (MSHV `2A202603688`) / `TMT202603688`
 - **Lớp (L3/L4):** L3–L4 (Track 3)
 - **Manifest (8 ký tự đầu của sha256):** `cf98c038`
 

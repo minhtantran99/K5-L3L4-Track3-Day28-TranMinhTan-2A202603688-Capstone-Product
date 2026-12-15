@@ -1,4 +1,4 @@
-# Hồ sơ sẵn sàng · Sản phẩm C-M3 của nhóm Cá nhân · Trần Minh Tân (`TMT202603688`)
+# Hồ sơ sẵn sàng · Sản phẩm C-M3 của nhóm Cá nhân · Trần Minh Tân · MSHV `2A202603688` (`TMT202603688`)
 
 > Người khác tin được sản phẩm này vì sao? Mọi con số ghi kèm manifest, số seed, khoảng tin cậy.
 

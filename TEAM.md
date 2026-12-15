@@ -1,6 +1,6 @@
 # Thành viên và phân công · Day 28 Track 3
 
-- Tên nhóm: Cá nhân · Trần Minh Tân (bài cá nhân theo hướng dẫn của labcoach)
+- Tên nhóm: Cá nhân · Trần Minh Tân · MSHV `2A202603688` (bài cá nhân theo hướng dẫn của labcoach; cột MSHV trong bảng bên dưới ghi phần số `202603688` theo quy định regex `\d{4,}` của `run.py`)
 - Mã nhóm (ghi giống hệt trong `TEAM.txt`): `TMT202603688`
 
 | Họ và tên | MSHV | Vai | Phần việc |

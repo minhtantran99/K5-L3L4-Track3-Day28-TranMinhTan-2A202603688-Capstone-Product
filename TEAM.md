@@ -1,11 +1,15 @@
 # Thành viên và phân công · Day 28 Track 3
 
-- Tên nhóm:
-- Mã nhóm (ghi giống hệt trong `TEAM.txt`):
+- Tên nhóm: Cá nhân · Trần Minh Tân · MSHV `2A202603688` (bài cá nhân theo hướng dẫn của labcoach; cột MSHV trong bảng bên dưới ghi phần số `202603688` theo quy định regex `\d{4,}` của `run.py`)
+- Mã nhóm (ghi giống hệt trong `TEAM.txt`): `TMT202603688`
 
 | Họ và tên | MSHV | Vai | Phần việc |
 | --- | --- | --- | --- |
-| | | | |
+| Trần Minh Tân | 202603688 | P1 | Trưởng hợp đồng · CP1 (`starter/contracts.py`) |
+| Trần Minh Tân | 202603688 | P2 | Trưởng đo · CP2, CP4 so cặp (`starter/full_chain.py`, `starter/compare.py`) |
+| Trần Minh Tân | 202603688 | P3 | Trưởng quy lỗi · CP3 (`starter/attribution.py`) |
+| Trần Minh Tân | 202603688 | P4 | Trưởng sửa sản phẩm · CP4 (`product/*.py`) |
+| Trần Minh Tân | 202603688 | P5 | Trưởng hồ sơ và demo · CP0, CP5, CP6 (`starter/readiness.py`, `submission/*`) |
 
 | Mã | Vai | Dẫn chặng | Việc chính |
 | --- | --- | --- | --- |
